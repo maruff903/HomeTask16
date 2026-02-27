@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.AssemblyInfo.cs
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\bin\Debug\net10.0\task2.exe
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\bin\Debug\net10.0\task2.deps.json
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\bin\Debug\net10.0\task2.runtimeconfig.json
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\bin\Debug\net10.0\task2.dll
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\bin\Debug\net10.0\task2.pdb
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.dll
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\refint\task2.dll
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.pdb
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\task2.genruntimeconfig.cache
+C:\Users\Admin\Desktop\C# Project2\Lesson15\hometask\task2\obj\Debug\net10.0\ref\task2.dll
